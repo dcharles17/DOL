@@ -149,6 +149,17 @@
         gap: 2rem;
     }
 
+    /* Teledentistry */
+    .teledentistry-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .teledentistry-sidebar {
+        position: static;
+        order: -1;
+    }
+
     /* Footer */
     .footer-content {
         grid-template-columns: 1fr;
